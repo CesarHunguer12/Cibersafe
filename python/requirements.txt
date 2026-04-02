@@ -1,0 +1,10 @@
+# Entrenamiento de redes neuronales (PyTorch) — Cibersafe ML
+# Python 3.10+ recomendado
+#
+# Windows (CPU, rueda más ligera): instalar PyTorch primero, luego el resto:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+#
+torch>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0

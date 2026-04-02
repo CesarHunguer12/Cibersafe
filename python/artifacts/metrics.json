@@ -1,0 +1,11 @@
+{
+  "final_val_metrics": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0
+  },
+  "epochs": 5,
+  "device": "cpu",
+  "weights": "C:\\Users\\Adalit\\Desktop\\BCKPro3\\ciber\\python\\artifacts\\ioc_risk_mlp.pt"
+}

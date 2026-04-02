@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Auth\AuthController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -23,4 +24,7 @@ Route::middleware('auth')->group(function () {
     Route::view('/soc/monitoreo', 'sections.soc')->name('soc')->middleware('role:super_admin,admin,analyst,operator');
     Route::view('/inteligencia', 'sections.intel')->name('intel')->middleware('role:super_admin,admin,analyst');
     Route::view('/administracion', 'sections.admin')->name('admin')->middleware('role:super_admin,admin');
+
+    // Módulo de Gestión de Usuarios
+    Route::resource('/users', UserController::class)->middleware('role:super_admin,admin');
 });

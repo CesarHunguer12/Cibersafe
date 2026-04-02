@@ -36,13 +36,16 @@
                         </div>
                     </div>
 
-                    <div class="mt-5 rounded-2xl border border-white/10 bg-black/20 p-5">
-                        <div class="text-xs text-slate-400">Siguiente paso sugerido</div>
-                        <div class="mt-2 text-sm">
-                            Módulo de gestión de usuarios (alta/baja/roles) y bitácora de acciones.
-                        </div>
-                        <div class="mt-2 text-xs text-slate-500">
-                            (Quedó listo el middleware `role` para proteger endpoints.)
+                    <div class="mt-5 rounded-2xl border border-white/10 bg-gradient-to-br from-cyan-500/10 to-transparent p-5">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="text-xs text-cyan-300/80 font-medium">Panel Operativo</div>
+                                <div class="mt-2 text-sm font-medium text-white">Módulo de Gestión de Usuarios</div>
+                                <div class="mt-1 text-xs text-slate-400">Control unificado de altas, bajas y cambios de rol.</div>
+                            </div>
+                            <a href="{{ route('users.index') }}" class="inline-flex items-center gap-2 rounded-xl bg-cyan-500/20 px-4 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/30 transition border border-cyan-400/20">
+                                Gestionar
+                            </a>
                         </div>
                     </div>
                 </div>

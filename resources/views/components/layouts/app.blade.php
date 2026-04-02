@@ -54,6 +54,7 @@
 
                                 @if (in_array($role, ['super_admin', 'admin'], true))
                                     <a href="{{ route('admin') }}" class="px-3 py-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition">Administración</a>
+                                    <a href="{{ route('users.index') }}" class="px-3 py-2 rounded-lg hover:bg-white/5 border border-transparent hover:border-white/10 transition">Usuarios</a>
                                 @endif
                             </nav>
 
